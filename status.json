@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:56:15.590Z",
+  "updatedAt": "2026-12-05T06:09:27.783Z",
   "sectors": [
     {
       "id": 1,
@@ -76,7 +76,7 @@
       "name": "Sektor Lischboden: Lischboden Schüpfenfluh Nord",
       "klassisch": "fahrbar",
       "skating": "fahrbar",
-      "bemerkung": "Aufstieg Schüpfenfluh noch geschlossen",
+      "bemerkung": "-",
       "km": "3",
       "schwierigkeit": "schwer",
       "hoehendifferenz": "160"
