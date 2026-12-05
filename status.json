@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:12:28.135Z",
+  "updatedAt": "2026-12-05T11:35:51.059Z",
   "sectors": [
     {
       "id": 1,
@@ -85,7 +85,7 @@
       "id": 9,
       "name": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
       "klassisch": "geschlossen",
-      "skating": "fahrbar",
+      "skating": "geschlossen",
       "bemerkung": "nur Chaltweh Skating machbar, über Schüpfefluh Aufstieg",
       "km": "10",
       "schwierigkeit": "mittel",
