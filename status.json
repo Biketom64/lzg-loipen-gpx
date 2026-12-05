@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T06:11:44.102Z",
+  "updatedAt": "2026-12-05T06:11:53.202Z",
   "sectors": [
     {
       "id": 1,
       "name": "Sektor Blockhaus: Selital-Holzerweg-Brügelweg-Burst-Pfyffe",
       "klassisch": "fahrbar",
-      "skating": "fahrbar",
+      "skating": "mittel",
       "bemerkung": "noch ohne Pfyffe und Loipen neben der Strasse nutzen",
       "km": "10",
       "schwierigkeit": "mittel",
@@ -75,7 +75,7 @@
       "id": 8,
       "name": "Sektor Lischboden: Lischboden Schüpfenfluh Nord",
       "klassisch": "fahrbar",
-      "skating": "fahrbar",
+      "skating": "mittel",
       "bemerkung": "-",
       "km": "3",
       "schwierigkeit": "schwer",
