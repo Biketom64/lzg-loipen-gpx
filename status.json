@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:11:53.202Z",
+  "updatedAt": "2026-12-05T06:12:01.350Z",
   "sectors": [
     {
       "id": 1,
@@ -84,8 +84,8 @@
     {
       "id": 9,
       "name": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
-      "klassisch": "fahrbar",
-      "skating": "geschlossen",
+      "klassisch": "geschlossen",
+      "skating": "fahrbar",
       "bemerkung": "",
       "km": "10",
       "schwierigkeit": "mittel",
