@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "Langlaufzentrum Gantrisch - Loipenstatus",
-  "updatedAt": "2026-12-09T20:13:44.410Z",
+  "updatedAt": "2026-12-10T18:56:21.930Z",
   "features": [
     {
       "type": "Feature",
@@ -6679,7 +6679,7 @@
         "ascentMeters": 180,
         "comment": "Pfyffe nur Skating",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -8168,7 +8168,7 @@
         "ascentMeters": 70,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -11197,7 +11197,7 @@
         "ascentMeters": 50,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -14201,7 +14201,7 @@
         "ascentMeters": 120,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -15525,7 +15525,7 @@
         "ascentMeters": 80,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -16969,7 +16969,7 @@
         "ascentMeters": 120,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -18103,7 +18103,7 @@
         "ascentMeters": 80,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -20167,7 +20167,7 @@
         "ascentMeters": 160,
         "comment": "-",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     },
     {
@@ -28426,7 +28426,7 @@
         "ascentMeters": 330,
         "comment": "nur Chaltweh Skating machbar, über Schüpfefluh Aufstieg",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-09T20:13:44.410Z"
+        "updatedAt": "2026-12-10T18:56:21.930Z"
       }
     }
   ]
