@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T05:28:11.183Z",
+  "updatedAt": "2026-12-12T05:30:28.592Z",
   "sectors": [
     {
       "id": 1,
       "name": "Sektor Blockhaus: Selital-Holzerweg-Brügelweg-Burst-Pfyffe",
-      "klassisch": "fahrbar",
+      "klassisch": "mittel",
       "skating": "mittel",
       "bemerkung": "Pfyffe nur Skating",
       "km": "10",
@@ -14,9 +14,9 @@
     {
       "id": 2,
       "name": "Sektor Ottenleue: Aufstieg Pfyffe - Ottenleue Burst",
-      "klassisch": "geschlossen",
-      "skating": "geschlossen",
-      "bemerkung": "",
+      "klassisch": "fahrbar",
+      "skating": "mittel",
+      "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "3",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "70"
@@ -24,8 +24,8 @@
     {
       "id": 3,
       "name": "Sektor Strasse: Süftenen - Untere Gantrischhütte",
-      "klassisch": "geschlossen",
-      "skating": "geschlossen",
+      "klassisch": "fahrbar",
+      "skating": "mittel",
       "bemerkung": "",
       "km": "7",
       "schwierigkeit": "einfach",
@@ -34,9 +34,9 @@
     {
       "id": 4,
       "name": "Sektor Höll: Höll Loipe",
-      "klassisch": "geschlossen",
-      "skating": "geschlossen",
-      "bemerkung": "",
+      "klassisch": "fahrbar",
+      "skating": "mittel",
+      "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "4",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "120"
@@ -74,7 +74,7 @@
     {
       "id": 8,
       "name": "Sektor Lischboden: Lischboden Schüpfenfluh Nord",
-      "klassisch": "fahrbar",
+      "klassisch": "mittel",
       "skating": "mittel",
       "bemerkung": "-",
       "km": "3",
@@ -84,9 +84,9 @@
     {
       "id": 9,
       "name": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
-      "klassisch": "geschlossen",
-      "skating": "geschlossen",
-      "bemerkung": "nur Chaltweh Skating machbar, über Schüpfefluh Aufstieg",
+      "klassisch": "fahrbar",
+      "skating": "mittel",
+      "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "10",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "330"
