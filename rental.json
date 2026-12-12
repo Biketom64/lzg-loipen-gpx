@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T11:35:48.949Z",
+  "updatedAt": "2026-12-12T07:25:07.227Z",
   "stations": [
     {
       "station": "Skivermietung Schwarzenbühl",
-      "zustand": "geschlossen"
+      "zustand": "offen"
     },
     {
       "station": "Skivermietung Gurnigel Berghaus",
-      "zustand": "geschlossen"
+      "zustand": "offen"
     },
     {
       "station": "Skivermietung Riffenmatt",
