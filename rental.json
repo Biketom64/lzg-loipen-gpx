@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:25:16.119Z",
+  "updatedAt": "2026-12-18T18:21:42.360Z",
   "stations": [
     {
       "station": "Skivermietung Schwarzenbühl",
@@ -11,7 +11,7 @@
     },
     {
       "station": "Skivermietung Riffenmatt",
-      "zustand": "offen"
+      "zustand": "geschlossen"
     }
   ]
 }
