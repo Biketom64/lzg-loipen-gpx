@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "Langlaufzentrum Gantrisch - Loipenstatus",
-  "updatedAt": "2026-12-18T18:56:20.871Z",
+  "updatedAt": "2026-12-19T18:56:20.751Z",
   "features": [
     {
       "type": "Feature",
@@ -6666,8 +6666,8 @@
         "condition": "passable",
         "classic": {
           "available": true,
-          "status": "fahrbar",
-          "preparedKm": 10
+          "status": "geschlossen",
+          "preparedKm": 0
         },
         "skating": {
           "available": true,
@@ -6679,7 +6679,7 @@
         "ascentMeters": 180,
         "comment": "Pfyffe nur Skating",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -8168,7 +8168,7 @@
         "ascentMeters": 70,
         "comment": "Achtung: z.T. dünne Schneedecke",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -11180,8 +11180,8 @@
         "title": "Sektor Strasse: Süftenen - Untere Gantrischhütte",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "open",
-        "condition": "passable",
+        "status": "closed",
+        "condition": "closed",
         "classic": {
           "available": true,
           "status": "geschlossen",
@@ -11189,15 +11189,15 @@
         },
         "skating": {
           "available": true,
-          "status": "fahrbar",
-          "preparedKm": 7
+          "status": "geschlossen",
+          "preparedKm": 0
         },
         "lengthKm": 7,
         "difficulty": "einfach",
         "ascentMeters": 50,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -14184,8 +14184,8 @@
         "title": "Sektor Höll: Höll Loipe",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "open",
-        "condition": "passable",
+        "status": "closed",
+        "condition": "closed",
         "classic": {
           "available": true,
           "status": "geschlossen",
@@ -14193,15 +14193,15 @@
         },
         "skating": {
           "available": true,
-          "status": "fahrbar",
-          "preparedKm": 4
+          "status": "geschlossen",
+          "preparedKm": 0
         },
         "lengthKm": 4,
         "difficulty": "mittel",
         "ascentMeters": 120,
         "comment": "Achtung: z.T. dünne Schneedecke",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -15525,7 +15525,7 @@
         "ascentMeters": 80,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -16969,7 +16969,7 @@
         "ascentMeters": 120,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -18103,7 +18103,7 @@
         "ascentMeters": 80,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -20151,7 +20151,7 @@
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
         "status": "open",
-        "condition": "passable",
+        "condition": "fair",
         "classic": {
           "available": true,
           "status": "fahrbar",
@@ -20159,7 +20159,7 @@
         },
         "skating": {
           "available": true,
-          "status": "fahrbar",
+          "status": "mittel",
           "preparedKm": 3
         },
         "lengthKm": 3,
@@ -20167,7 +20167,7 @@
         "ascentMeters": 160,
         "comment": "-",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     },
     {
@@ -28409,8 +28409,8 @@
         "title": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "open",
-        "condition": "passable",
+        "status": "closed",
+        "condition": "closed",
         "classic": {
           "available": true,
           "status": "geschlossen",
@@ -28418,15 +28418,15 @@
         },
         "skating": {
           "available": true,
-          "status": "fahrbar",
-          "preparedKm": 10
+          "status": "geschlossen",
+          "preparedKm": 0
         },
         "lengthKm": 10,
         "difficulty": "mittel",
         "ascentMeters": 330,
         "comment": "Achtung: z.T. dünne Schneedecke",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-18T18:56:20.871Z"
+        "updatedAt": "2026-12-19T18:56:20.751Z"
       }
     }
   ]
