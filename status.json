@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T18:56:14.874Z",
+  "updatedAt": "2026-12-21T05:45:34.698Z",
   "sectors": [
     {
       "id": 1,
       "name": "Sektor Blockhaus: Selital-Holzerweg-Brügelweg-Burst-Pfyffe",
-      "klassisch": "geschlossen",
-      "skating": "fahrbar",
+      "klassisch": "fahrbar",
+      "skating": "mittel",
       "bemerkung": "Pfyffe nur Skating",
       "km": "10",
       "schwierigkeit": "mittel",
@@ -14,8 +14,8 @@
     {
       "id": 2,
       "name": "Sektor Ottenleue: Aufstieg Pfyffe - Ottenleue Burst",
-      "klassisch": "geschlossen",
-      "skating": "fahrbar",
+      "klassisch": "fahrbar",
+      "skating": "mittel",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "3",
       "schwierigkeit": "mittel",
@@ -34,8 +34,8 @@
     {
       "id": 4,
       "name": "Sektor Höll: Höll Loipe",
-      "klassisch": "geschlossen",
-      "skating": "geschlossen",
+      "klassisch": "mittel",
+      "skating": "mittel",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "4",
       "schwierigkeit": "mittel",
@@ -45,7 +45,7 @@
       "id": 5,
       "name": "Sektor Grönegg: Grön Loipe",
       "klassisch": "geschlossen",
-      "skating": "geschlossen",
+      "skating": "fahrbar",
       "bemerkung": "",
       "km": "2",
       "schwierigkeit": "mittel",
