@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T05:45:34.698Z",
+  "updatedAt": "2026-12-21T07:47:57.115Z",
   "sectors": [
     {
       "id": 1,
       "name": "Sektor Blockhaus: Selital-Holzerweg-Brügelweg-Burst-Pfyffe",
       "klassisch": "fahrbar",
       "skating": "mittel",
-      "bemerkung": "Pfyffe nur Skating",
+      "bemerkung": "-",
       "km": "10",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "180"
