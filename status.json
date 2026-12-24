@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:56:14.682Z",
+  "updatedAt": "2026-12-24T06:01:46.255Z",
   "sectors": [
     {
       "id": 1,
@@ -25,7 +25,7 @@
       "id": 3,
       "name": "Sektor Strasse: Süftenen - Untere Gantrischhütte",
       "klassisch": "geschlossen",
-      "skating": "mittel",
+      "skating": "fahrbar",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "7",
       "schwierigkeit": "einfach",
