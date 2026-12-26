@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T18:56:14.781Z",
+  "updatedAt": "2026-12-26T05:53:15.363Z",
   "sectors": [
     {
       "id": 1,
       "name": "Sektor Blockhaus: Selital-Holzerweg-Brügelweg-Burst-Pfyffe",
-      "klassisch": "mittel",
-      "skating": "gut",
+      "klassisch": "fahrbar",
+      "skating": "mittel",
       "bemerkung": "-",
       "km": "10",
       "schwierigkeit": "mittel",
@@ -14,8 +14,8 @@
     {
       "id": 2,
       "name": "Sektor Ottenleue: Aufstieg Pfyffe - Ottenleue Burst",
-      "klassisch": "mittel",
-      "skating": "mittel",
+      "klassisch": "geschlossen",
+      "skating": "fahrbar",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "3",
       "schwierigkeit": "mittel",
@@ -34,8 +34,8 @@
     {
       "id": 4,
       "name": "Sektor Höll: Höll Loipe",
-      "klassisch": "mittel",
-      "skating": "gut",
+      "klassisch": "geschlossen",
+      "skating": "geschlossen",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "4",
       "schwierigkeit": "mittel",
@@ -45,7 +45,7 @@
       "id": 5,
       "name": "Sektor Grönegg: Grön Loipe",
       "klassisch": "geschlossen",
-      "skating": "fahrbar",
+      "skating": "geschlossen",
       "bemerkung": "",
       "km": "2",
       "schwierigkeit": "mittel",
@@ -64,8 +64,8 @@
     {
       "id": 7,
       "name": "Sektor Gurnigel: Panzerplatte inkl. Verbindung",
-      "klassisch": "mittel",
-      "skating": "mittel",
+      "klassisch": "geschlossen",
+      "skating": "fahrbar",
       "bemerkung": "",
       "km": "2",
       "schwierigkeit": "mittel",
@@ -74,8 +74,8 @@
     {
       "id": 8,
       "name": "Sektor Lischboden: Lischboden Schüpfenfluh Nord",
-      "klassisch": "gut",
-      "skating": "gut",
+      "klassisch": "mittel",
+      "skating": "mittel",
       "bemerkung": "-",
       "km": "3",
       "schwierigkeit": "schwer",
@@ -84,8 +84,8 @@
     {
       "id": 9,
       "name": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
-      "klassisch": "fahrbar",
-      "skating": "mittel",
+      "klassisch": "geschlossen",
+      "skating": "fahrbar",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "10",
       "schwierigkeit": "mittel",
