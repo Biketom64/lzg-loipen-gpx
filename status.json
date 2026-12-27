@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T18:56:14.752Z",
+  "updatedAt": "2026-12-27T05:30:23.347Z",
   "sectors": [
     {
       "id": 1,
       "name": "Sektor Blockhaus: Selital-Holzerweg-Brügelweg-Burst-Pfyffe",
-      "klassisch": "fahrbar",
+      "klassisch": "mittel",
       "skating": "mittel",
       "bemerkung": "-",
       "km": "10",
@@ -65,7 +65,7 @@
       "id": 7,
       "name": "Sektor Gurnigel: Panzerplatte inkl. Verbindung",
       "klassisch": "geschlossen",
-      "skating": "fahrbar",
+      "skating": "geschlossen",
       "bemerkung": "",
       "km": "2",
       "schwierigkeit": "mittel",
@@ -85,7 +85,7 @@
       "id": 9,
       "name": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
       "klassisch": "geschlossen",
-      "skating": "fahrbar",
+      "skating": "geschlossen",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "10",
       "schwierigkeit": "mittel",
