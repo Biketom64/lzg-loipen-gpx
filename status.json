@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T18:56:15.360Z",
+  "updatedAt": "2026-12-28T05:49:35.061Z",
   "sectors": [
     {
       "id": 1,
       "name": "Sektor Blockhaus: Selital-Holzerweg-Brügelweg-Burst-Pfyffe",
       "klassisch": "mittel",
       "skating": "mittel",
-      "bemerkung": "-",
+      "bemerkung": "Achtung: z.T. apere Stellen & Steine",
       "km": "10",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "180"
@@ -24,9 +24,9 @@
     {
       "id": 3,
       "name": "Sektor Strasse: Süftenen - Untere Gantrischhütte",
-      "klassisch": "geschlossen",
+      "klassisch": "fahrbar",
       "skating": "fahrbar",
-      "bemerkung": "Achtung: z.T. dünne Schneedecke",
+      "bemerkung": "Achtung: z.T. apere Stellen & Steine",
       "km": "7",
       "schwierigkeit": "einfach",
       "hoehendifferenz": "50"
@@ -35,7 +35,7 @@
       "id": 4,
       "name": "Sektor Höll: Höll Loipe",
       "klassisch": "geschlossen",
-      "skating": "geschlossen",
+      "skating": "fahrbar",
       "bemerkung": "Achtung: z.T. dünne Schneedecke",
       "km": "4",
       "schwierigkeit": "mittel",
@@ -46,7 +46,7 @@
       "name": "Sektor Grönegg: Grön Loipe",
       "klassisch": "geschlossen",
       "skating": "geschlossen",
-      "bemerkung": "",
+      "bemerkung": "Panzerplatte gut, Verbindungen nicht gut",
       "km": "2",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "80"
@@ -64,9 +64,9 @@
     {
       "id": 7,
       "name": "Sektor Gurnigel: Panzerplatte inkl. Verbindung",
-      "klassisch": "geschlossen",
-      "skating": "geschlossen",
-      "bemerkung": "",
+      "klassisch": "mittel",
+      "skating": "mittel",
+      "bemerkung": "Panzerplatte gut, Verbindungen nicht gut",
       "km": "2",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "80"
@@ -84,9 +84,9 @@
     {
       "id": 9,
       "name": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
-      "klassisch": "geschlossen",
-      "skating": "geschlossen",
-      "bemerkung": "Achtung: z.T. dünne Schneedecke",
+      "klassisch": "fahrbar",
+      "skating": "fahrbar",
+      "bemerkung": "Achtung: z.T. apere Stellen & Steine",
       "km": "10",
       "schwierigkeit": "mittel",
       "hoehendifferenz": "330"
