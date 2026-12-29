@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:56:14.642Z",
+  "updatedAt": "2026-12-29T05:55:02.047Z",
   "sectors": [
     {
       "id": 1,
@@ -24,7 +24,7 @@
     {
       "id": 3,
       "name": "Sektor Strasse: Süftenen - Untere Gantrischhütte",
-      "klassisch": "fahrbar",
+      "klassisch": "geschlossen",
       "skating": "fahrbar",
       "bemerkung": "Achtung: z.T. apere Stellen & Steine",
       "km": "7",
@@ -64,7 +64,7 @@
     {
       "id": 7,
       "name": "Sektor Gurnigel: Panzerplatte inkl. Verbindung",
-      "klassisch": "mittel",
+      "klassisch": "geschlossen",
       "skating": "mittel",
       "bemerkung": "Panzerplatte gut, Verbindungen nicht gut",
       "km": "2",
@@ -84,7 +84,7 @@
     {
       "id": 9,
       "name": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
-      "klassisch": "fahrbar",
+      "klassisch": "geschlossen",
       "skating": "fahrbar",
       "bemerkung": "Achtung: z.T. apere Stellen & Steine",
       "km": "10",
