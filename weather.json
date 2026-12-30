@@ -1,9 +1,9 @@
 {
   "station": "LZG_Selital (LZG_Innen)",
-  "updatedAt": "2026-12-30T19:17:34.996Z",
+  "updatedAt": "2026-12-30T19:27:34.737Z",
   "temp": 2.7,
-  "humidity": 65,
-  "pressure": 884,
+  "humidity": 66,
+  "pressure": 883,
   "rain1h": null,
   "rain24h": null,
   "windStrength": null,
