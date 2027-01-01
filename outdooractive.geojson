@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "Langlaufzentrum Gantrisch - Loipenstatus",
-  "updatedAt": "2026-12-31T18:56:20.924Z",
+  "updatedAt": "2027-01-01T07:17:13.443Z",
   "features": [
     {
       "type": "Feature",
@@ -6663,23 +6663,23 @@
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
         "status": "open",
-        "condition": "fair",
+        "condition": "good",
         "classic": {
           "available": true,
-          "status": "mittel",
+          "status": "gut",
           "preparedKm": 10
         },
         "skating": {
           "available": true,
-          "status": "mittel",
+          "status": "gut",
           "preparedKm": 10
         },
         "lengthKm": 10,
         "difficulty": "mittel",
         "ascentMeters": 180,
-        "comment": "Achtung: z.T. apere Stellen & Steine",
+        "comment": "-",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -8151,24 +8151,24 @@
         "title": "Sektor Ottenleue: Aufstieg Pfyffe - Ottenleue Burst",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "closed",
-        "condition": "closed",
+        "status": "open",
+        "condition": "good",
         "classic": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "gut",
+          "preparedKm": 3
         },
         "skating": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "gut",
+          "preparedKm": 3
         },
         "lengthKm": 3,
         "difficulty": "mittel",
         "ascentMeters": 70,
-        "comment": "Achtung: z.T. dünne Schneedecke",
+        "comment": "-",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -11180,24 +11180,24 @@
         "title": "Sektor Strasse: Süftenen - Untere Gantrischhütte",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "closed",
-        "condition": "closed",
+        "status": "open",
+        "condition": "good",
         "classic": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "gut",
+          "preparedKm": 7
         },
         "skating": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "gut",
+          "preparedKm": 7
         },
         "lengthKm": 7,
         "difficulty": "einfach",
         "ascentMeters": 50,
-        "comment": "Achtung: z.T. apere Stellen & Steine",
+        "comment": "Schneeverwehungen",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -14184,24 +14184,24 @@
         "title": "Sektor Höll: Höll Loipe",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "closed",
-        "condition": "closed",
+        "status": "open",
+        "condition": "good",
         "classic": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "gut",
+          "preparedKm": 4
         },
         "skating": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "gut",
+          "preparedKm": 4
         },
         "lengthKm": 4,
         "difficulty": "mittel",
         "ascentMeters": 120,
-        "comment": "Achtung: z.T. dünne Schneedecke",
+        "comment": "Schneeverwehungen",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -15508,24 +15508,24 @@
         "title": "Sektor Grönegg: Grön Loipe",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "closed",
-        "condition": "closed",
+        "status": "open",
+        "condition": "fair",
         "classic": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "mittel",
+          "preparedKm": 2
         },
         "skating": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "mittel",
+          "preparedKm": 2
         },
         "lengthKm": 2,
         "difficulty": "mittel",
         "ascentMeters": 80,
         "comment": "-",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -16969,7 +16969,7 @@
         "ascentMeters": 120,
         "comment": null,
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -18086,24 +18086,24 @@
         "title": "Sektor Gurnigel: Panzerplatte inkl. Verbindung",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "closed",
-        "condition": "closed",
+        "status": "open",
+        "condition": "fair",
         "classic": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "mittel",
+          "preparedKm": 2
         },
         "skating": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "mittel",
+          "preparedKm": 2
         },
         "lengthKm": 2,
         "difficulty": "mittel",
         "ascentMeters": 80,
-        "comment": "Panzerplatte gut, Verbindungen nicht gut",
+        "comment": "Schneeverwehungen",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -20150,24 +20150,24 @@
         "title": "Sektor Lischboden: Lischboden Schüpfenfluh Nord",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "open",
-        "condition": "fair",
+        "status": "closed",
+        "condition": "closed",
         "classic": {
           "available": true,
-          "status": "mittel",
-          "preparedKm": 3
+          "status": "geschlossen",
+          "preparedKm": 0
         },
         "skating": {
           "available": true,
-          "status": "mittel",
-          "preparedKm": 3
+          "status": "geschlossen",
+          "preparedKm": 0
         },
         "lengthKm": 3,
         "difficulty": "schwer",
         "ascentMeters": 160,
         "comment": "-",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     },
     {
@@ -28409,24 +28409,24 @@
         "title": "Sektor Wasserscheide: alle Loipen Schüpfenfluh",
         "category": "cross-country-skiing",
         "activity": "cross-country-skiing",
-        "status": "closed",
-        "condition": "closed",
+        "status": "open",
+        "condition": "fair",
         "classic": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "mittel",
+          "preparedKm": 10
         },
         "skating": {
           "available": true,
-          "status": "geschlossen",
-          "preparedKm": 0
+          "status": "mittel",
+          "preparedKm": 10
         },
         "lengthKm": 10,
         "difficulty": "mittel",
         "ascentMeters": 330,
-        "comment": "Achtung: z.T. apere Stellen & Steine",
+        "comment": "Schneeverwehungen",
         "source": "Langlaufzentrum Gantrisch (LZG)",
-        "updatedAt": "2026-12-31T18:56:20.924Z"
+        "updatedAt": "2027-01-01T07:17:13.443Z"
       }
     }
   ]
